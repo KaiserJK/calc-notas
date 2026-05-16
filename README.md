@@ -13,7 +13,6 @@ Projeto desenvolvido para a disciplina de Métodos Ágeis.
 
 - `calculadora.py` → código principal
 - `test_calculadora.py` → testes automatizados
-- `requirements.txt` → bibliotecas utilizadas
 - `.gitignore` → arquivos ignorados pelo Git
 
 ## Como executar o projeto
